@@ -3,6 +3,8 @@ local M = {}
 
 -- see :help highlight-groups for group info
 
+---@param c tairiki.Palette
+---@param opts tairiki.Config
 ---@return tairiki.Highlights
 function M.get(c, opts)
   --stylua: ignore
@@ -105,6 +107,7 @@ function M.get(c, opts)
     Debug                       = { fg = c.diag.warn },
     Define                      = { fg = c.syn.keyword },
     Delimiter                   = { fg = c.syn.delim },
+    Dimmed                      = { fg = c.syn.comment },
     Error                       = { fg = c.diag.error },
     Exception                   = { fg = c.syn.exception },
     Float                       = { fg = c.syn.literal },
