@@ -107,7 +107,7 @@ function M.get(c, opts)
     Debug                       = { fg = c.diag.warn },
     Define                      = { fg = c.syn.keyword },
     Delimiter                   = { fg = c.syn.delim },
-    Dimmed                      = { fg = c.syn.comment },
+    Dimmed                      = { fg = c.comment },
     Error                       = { fg = c.diag.error },
     Exception                   = { fg = c.syn.exception },
     Float                       = { fg = c.syn.literal },
